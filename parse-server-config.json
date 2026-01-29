@@ -1,0 +1,13 @@
+{
+  "appId": "lensTranslateAppId",
+  "masterKey": "lensTranslateMasterKey",
+  "serverURL": "http://localhost:1337/parse",
+  "databaseURI": "mongodb://localhost:27017/lensTranslate",
+  "port": 1337,
+  "cloud": "./cloud/main.js",
+  "liveQuery": {
+    "classNames": ["Translation"]
+  },
+  "allowClientClassCreation": true,
+  "enableAnonymousUsers": true
+}

@@ -1,0 +1,31 @@
+{
+  "name": "LensTranslate Pro",
+  "short_name": "LensTranslate",
+  "description": "Camera OCR Translation App",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2E86AB",
+  "theme_color": "#2E86AB",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/96/000000/translate.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "https://img.icons8.com/color/144/000000/translate.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "https://img.icons8.com/color/192/000000/translate.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/000000/translate.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
